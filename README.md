@@ -115,7 +115,7 @@ The main software functions include:
 
 - Vijay Pratap Singh Rathore
 - Virendra Saini
-- Vinod Rajwhaput
+- Vinod Rajput
 
 **Project Guide:** Dr. Indu Bhuria
 
